@@ -1,0 +1,147 @@
+.country-list-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 28px 128px 32px;
+  min-height: 100vh;
+}
+
+.country-list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 24px;
+  margin-bottom: 28px;
+}
+
+.country-list-header h1 {
+  color: #0f172a;
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+  margin: 0 0 6px;
+}
+
+.country-list-header .subtitle {
+  color: #64748b;
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+.btn-add {
+  align-items: center;
+  background: #ec0029;
+  border-radius: 8px;
+  color: #ffffff;
+  border: none;
+  display: inline-flex;
+  font-size: 0.9rem;
+  font-weight: 600;
+  gap: 8px;
+  padding: 10px 16px;
+  cursor: pointer;
+  transition: background-color 0.15s ease, transform 0.15s ease;
+  white-space: nowrap;
+}
+
+.btn-add:hover {
+  background: #c8001f;
+  transform: translateY(-1px);
+}
+
+.btn-add:active {
+  transform: translateY(0);
+}
+
+.loading,
+.empty-state {
+  text-align: center;
+  padding: 48px 32px;
+  background: #ffffff;
+  border: 1px dashed #cbd5e1;
+  border-radius: 14px;
+  margin-top: 18px;
+}
+
+.loading {
+  color: #94a3b8;
+  font-size: 1rem;
+  border-style: solid;
+  border-color: #e2e8f0;
+}
+
+.empty-state h2 {
+  color: #0f172a;
+  font-size: 1.2rem;
+  margin: 0 0 12px;
+  font-weight: 600;
+}
+
+.empty-state p {
+  color: #64748b;
+  margin: 0 0 24px;
+  font-size: 0.95rem;
+}
+
+.error-message {
+  background-color: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: 12px;
+  padding: 16px 20px;
+  margin-bottom: 20px;
+  color: #991b1b;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.95rem;
+}
+
+.btn-retry {
+  background-color: #ef4444;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: background-color 0.2s;
+}
+
+.btn-retry:hover {
+  background-color: #dc2626;
+}
+
+.country-list {
+  display: grid;
+  gap: 20px;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+}
+
+@media (max-width: 960px) {
+  .country-list-container {
+    padding: 20px 64px 24px;
+  }
+
+  .country-list-header {
+    flex-direction: column;
+  }
+
+  .btn-add {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+@media (max-width: 640px) {
+  .country-list-container {
+    padding: 16px 24px 20px;
+  }
+
+  .country-list-header h1 {
+    font-size: 1.35rem;
+  }
+
+  .country-list {
+    grid-template-columns: 1fr;
+  }
+}
